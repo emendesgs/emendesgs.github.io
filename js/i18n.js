@@ -18,7 +18,7 @@ const I18N = {
         cv_download: "curriculo-everton-mendes.pdf",
 
         // Hero
-        hero_status: "IT Specialist · Aberto a conexões",
+        hero_status: "Senior Software Engineer · Aberto a conexões",
         hero_role_prefix: "Especialista Frontend & ",
         hero_role_highlight: "Engenheiro de Software",
         hero_bio: "Mais de 7 anos construindo arquiteturas frontend escaláveis e sistemas distribuídos de alta criticidade. Especialista no ecossistema <strong>Angular (Signals/RxJS)</strong>, <strong>Micro-frontends</strong> e <strong>Design Systems</strong>, com sólida atuação em microsserviços <strong>Java (Spring Boot)</strong> e pagamentos instantâneos de larga escala (PIX).",
@@ -27,7 +27,7 @@ const I18N = {
 
         // Code Terminal
         code_comment: "// Perfil Arquitetural",
-        code_role: "'IT Specialist'",
+        code_role: "'Senior Software Engineer'",
         code_exp: "'7+ anos'",
         code_domain: "'Banking / PIX Transacional'",
         code_design: "'Design Gráfico (SAGA)'",
@@ -47,7 +47,7 @@ const I18N = {
         about_title: "Sobre Mim",
         about_subtitle: "Engenharia sólida focada em manutenibilidade, alta concorrência e harmonia entre design e código.",
         about_p1: "Sou Engenheiro de Software com trajetória consolidada em ambientes de alta criticidade e larga escala nos setores financeiro e varejista.",
-        about_p2: "Atualmente, como <strong>IT Specialist na F1RST (Grupo Santander)</strong>, lidero tecnicamente frentes de arquitetura frontend, direcionando a migração de monólitos legados para ecossistemas modernos de micro-frontends em Angular e assegurando a governança de Design Systems corporativos.",
+        about_p2: "Atualmente, como <strong>Senior Software Engineer na F1RST (Grupo Santander)</strong>, lidero tecnicamente frentes de arquitetura frontend, direcionando a migração de monólitos legados para ecossistemas modernos de micro-frontends em Angular e assegurando a governança de Design Systems corporativos.",
         about_p3: "Anteriormente, atuei no núcleo de desenvolvimento e sustentação de soluções estratégicas para o <strong>PIX-PJ no Banco Bradesco (via Capgemini)</strong>, operando sob requisitos estritos de segurança e tolerância zero a indisponibilidade.",
         about_p4: "Minha formação prévia em <strong>Design Gráfico</strong> me permite atuar como elo colaborativo natural entre times de UX/UI e equipes de engenharia, criando componentes com alta fidelidade visual, acessibilidade e ergonomia.",
 
@@ -64,7 +64,7 @@ const I18N = {
         exp_title: "Trajetória Profissional",
         exp_subtitle: "Histórico comprovado de impacto e liderança técnica em grandes operações.",
 
-        exp_1_title: "IT Specialist & Liderança Técnica",
+        exp_1_title: "Senior Software Engineer (IT Specialist)",
         exp_1_period: "Maio 2026 — Presente",
         exp_1_company: "F1RST Digital Services (Grupo Santander) · São Paulo, SP (Híbrido)",
         exp_1_b1: "Liderança técnica e direcionamento arquitetural na migração de plataformas legadas para micro-frontends modernos em Angular.",
@@ -167,7 +167,7 @@ const I18N = {
         cv_download: "resume-everton-mendes.pdf",
 
         // Hero
-        hero_status: "IT Specialist · Open to opportunities",
+        hero_status: "Senior Software Engineer · Open to opportunities",
         hero_role_prefix: "Frontend Specialist & ",
         hero_role_highlight: "Software Engineer",
         hero_bio: "Over 7 years building scalable frontend architectures and mission-critical distributed systems. Specialist in the <strong>Angular ecosystem (Signals/RxJS)</strong>, <strong>Micro-frontends</strong>, and <strong>Design Systems</strong>, with strong expertise in <strong>Java (Spring Boot)</strong> microservices and large-scale instant payments (PIX).",
@@ -176,7 +176,7 @@ const I18N = {
 
         // Code Terminal
         code_comment: "// Architectural Profile",
-        code_role: "'IT Specialist'",
+        code_role: "'Senior Software Engineer'",
         code_exp: "'7+ years'",
         code_domain: "'Banking / Transactional PIX'",
         code_design: "'Graphic Design Degree (SAGA)'",
@@ -196,7 +196,7 @@ const I18N = {
         about_title: "About Me",
         about_subtitle: "Solid engineering focused on maintainability, high concurrency, and seamless harmony between design and code.",
         about_p1: "I am a Software Engineer with an established track record in high-criticality, large-scale systems across the financial and retail sectors.",
-        about_p2: "Currently, as an <strong>IT Specialist at F1RST (Santander Group)</strong>, I lead frontend architecture initiatives, steering the migration of legacy monoliths to modern Angular micro-frontends and ensuring corporate Design System governance.",
+        about_p2: "Currently, as a <strong>Senior Software Engineer at F1RST (Santander Group)</strong>, I lead frontend architecture initiatives, steering the migration of legacy monoliths to modern Angular micro-frontends and ensuring corporate Design System governance.",
         about_p3: "Previously, I developed and maintained mission-critical modules for the <strong>PIX instant payment ecosystem at Banco Bradesco (via Capgemini)</strong>, operating under strict security protocols and zero-downtime tolerance.",
         about_p4: "My academic background in <strong>Graphic Design</strong> enables me to serve as a natural bridge between UX/UI designers and engineering squads, delivering components with high visual fidelity, accessibility (WCAG), and ergonomics.",
 
@@ -213,7 +213,7 @@ const I18N = {
         exp_title: "Professional Journey",
         exp_subtitle: "Proven history of technical leadership, architectural rigor, and enterprise impact.",
 
-        exp_1_title: "IT Specialist & Technical Leadership",
+        exp_1_title: "Senior Software Engineer (IT Specialist)",
         exp_1_period: "May 2026 — Present",
         exp_1_company: "F1RST Digital Services (Santander Group) · São Paulo, SP (Hybrid)",
         exp_1_b1: "Technical leadership and architectural roadmap for migrating legacy banking platforms into modern Angular micro-frontends.",
